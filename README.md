@@ -45,16 +45,16 @@ Aperçu de mes activités de développement, comprenant mes projets publics ains
 <!-- REPO-STATS:START -->
 | Indicateur | Nombre |
 |:--|--:|
-| **Total de mes dépôts** | **14** |
+| **Total de mes dépôts** | **15** |
 | Dépôts publics | **3** |
-| Dépôts privés | **11** |
+| Dépôts privés | **12** |
 
 🔒 Le code des dépôts privés reste confidentiel ; leurs informations de présentation sont visibles plus bas.
 
-*Dernière synchronisation : 2026-11-04 (UTC)*
+*Dernière synchronisation : 2026-11-23 (UTC)*
 
-<!-- REPO-COUNTS:14,3,11 -->
-<!-- REPO-DATE:2026-11-04 -->
+<!-- REPO-COUNTS:15,3,12 -->
+<!-- REPO-DATE:2026-11-23 -->
 <!-- REPO-STATS:END -->
 
 ## 📁 Catalogue automatique de mes projets
@@ -66,6 +66,7 @@ Noms, descriptions et technologies publiés volontairement. **Le code source et 
 
 | Dépôt | Description | Stack technique |
 |:--|:--|:--|
+| 🔒 `cabinet-orochi` | Site institutionnel du Cabinet Orochi — formations, accompagnement pédagogique et partenariats scolaires\. | **Langages :** `HTML`, `CSS`, `JavaScript` ; **Technologies détectées :** Non identifiées automatiquement |
 | 🔒 `djemafatis` | Site officiel DJEMAFATIS — services, formations, boutique et déploiement CI/CD | **Langages :** `PHP`, `JavaScript`, `CSS` ; **Technologies détectées :** Non identifiées automatiquement |
 | 🔒 `gkn-solutions` | Site officiel de GKN\-SOLUTIONS : voyages, visas, assurances, transport et services\. | **Langages :** `PHP`, `JavaScript`, `CSS`, `Hack` ; **Technologies détectées :** Non identifiées automatiquement |
 | 🔒 `isolutions-platform` | Plateforme web officielle I\-SOLUTIONS — Gestion, services et solutions numériques\. | **Langages :** Non détectés ; **Technologies détectées :** Non identifiées automatiquement |
@@ -86,10 +87,10 @@ Noms, descriptions et technologies publiés volontairement. **Le code source et 
 | [Ibn\-1306](https://github.com/Ibn-1306/Ibn-1306) | Description non renseignée | **Langages :** `Python` ; **Technologies détectées :** Non identifiées automatiquement |
 | [jolipo\-web](https://github.com/Ibn-1306/jolipo-web) | Description non renseignée | **Langages :** `CSS`, `HTML`, `JavaScript` ; **Technologies détectées :** Non identifiées automatiquement |
 
-*Catalogue actualisé : 2026-11-05 (UTC)*
+*Catalogue actualisé : 2026-11-23 (UTC)*
 
-<!-- REPO-CATALOG-HASH:9175b097fab57011 -->
-<!-- REPO-CATALOG-DATE:2026-11-05 -->
+<!-- REPO-CATALOG-HASH:68745765f56e3f86 -->
+<!-- REPO-CATALOG-DATE:2026-11-23 -->
 <!-- REPO-CATALOG:END -->
 
 
