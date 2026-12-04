@@ -1,6 +1,6 @@
 # Bonjour, je suis Ibrahim Nianta 👋
 
-### Software Engineer | Full-Stack Developer | DevOps | Specialist LLM & IA | Support IT Specialist | Graphiste designer
+### Software Engineer | Full-Stack Developer | DevOps | Specialist LLM & IA | Expert ERP Dolibarr | Support IT Specialist | Graphiste designer
 
 **J'adore concevoir des applications évolutives, développer des systèmes fiables et transformer des idées ambitieuses en solutions numériques performantes.**
 
