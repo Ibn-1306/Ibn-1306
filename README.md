@@ -74,10 +74,10 @@ Noms, descriptions et technologies publiés volontairement. **Le code source et 
 | 🔒 `jvs-ci` | Site internet JABELL VOYAGES ET SERVICES \- système de formulaire intelligent pour les réservations en ligne | **Langages :** `PHP`, `CSS`, `JavaScript`, `HTML`, `Shell` ; **Technologies détectées :** Non identifiées automatiquement |
 | 🔒 `oulingue-voyage` | Site officiel d’OULINGUE VOYAGE : destinations, services et demandes de voyage transmises aux agences via WhatsApp\. | **Langages :** `PHP`, `CSS`, `JavaScript`, `PowerShell`, `Hack` ; **Technologies détectées :** Non identifiées automatiquement |
 | 🔒 `ryan-travel-agency` | Site vitrine de RYAN TRAVEL AGENCY à Treichville, Abidjan : services, idées de destinations et formulaires de demandes de voyage\. | **Langages :** `HTML`, `CSS`, `JavaScript`, `PHP` ; **Technologies détectées :** Non identifiées automatiquement |
+| 🔒 `solutcloud-demoform` | Plateforme sécurisée d'inscription aux démonstrations live de SOLUTCLOUD par I\-SOLUTIONS, intégrant Dolibarr ERP/CRM, Brevo API REST, une interface responsive et un pipeline CI/CD automatisé\. | **Langages :** `PHP`, `CSS`, `Python`, `JavaScript` ; **Technologies détectées :** Non identifiées automatiquement |
 | 🔒 `solutcloud-portal` | Portail central de gestion administrative et technique pour SOLUTCLOUD \(SaaS ERP/CRM\)\. Gestion des clients, des abonnements et contrôle à distance \(Kill Switch\) des instances\. | **Langages :** `PHP`, `Blade`, `JavaScript`, `CSS` ; **Technologies détectées :** `Laravel`, `Tailwind CSS`, `Vite` |
 | 🔒 `solutcloud-prospection` | Outil de capture de prospects terrain pour l'ERP/CRM SolutCloud\. Interface mobile\-first optimisée pour la saisie rapide, intégration native Dolibarr et pipeline CI/CD automatisé\. | **Langages :** `PHP`, `CSS`, `JavaScript`, `HTML`, `PowerShell` ; **Technologies détectées :** Non identifiées automatiquement |
 | 🔒 `solutcloud-web` | Plateforme SaaS SOLUTCLOUD \| Solution ERP/CRM Dolibarr pour PME\. Built with Vanilla Stack \(HTML5, CSS3, JS\) for high performance &amp; SEO\. | **Langages :** `HTML`, `CSS`, `JavaScript`, `PHP` ; **Technologies détectées :** Non identifiées automatiquement |
-| 🔒 `solutcloud-webinaire1` | Plateforme d'inscription sécurisée aux webinaires pour SOLUTCLOUD par I\-SOLUTIONS, intégrant l'API REST Dolibarr ERP/CRM, une interface utilisateur réactive et un déploiement CI/CD automatisé\. | **Langages :** `PHP`, `CSS`, `Python`, `JavaScript` ; **Technologies détectées :** Non identifiées automatiquement |
 | 🔒 `solutprint` | SOLUTPRINT — Plateforme web professionnelle d'impression, catalogue de produits, demandes de devis et administration\. PHP, MySQL et CI/CD GitHub Actions sur LWS\. | **Langages :** `CSS`, `PHP`, `JavaScript`, `Python` ; **Technologies détectées :** Non identifiées automatiquement |
 | 🔒 `solutprint_next` | Boutique en ligne et espace d’administration SOLUTPRINT — Next\.js, React et MySQL\. | **Langages :** `JavaScript`, `Python` ; **Technologies détectées :** `MySQL`, `Next.js`, `React` |
 
@@ -89,10 +89,10 @@ Noms, descriptions et technologies publiés volontairement. **Le code source et 
 | [Ibn\-1306](https://github.com/Ibn-1306/Ibn-1306) | Description non renseignée | **Langages :** `Python` ; **Technologies détectées :** Non identifiées automatiquement |
 | [jolipo\-web](https://github.com/Ibn-1306/jolipo-web) | Description non renseignée | **Langages :** `CSS`, `HTML`, `JavaScript` ; **Technologies détectées :** Non identifiées automatiquement |
 
-*Catalogue actualisé : 2026-12-14 (UTC)*
+*Catalogue actualisé : 2026-12-16 (UTC)*
 
-<!-- REPO-CATALOG-HASH:288cf0abbb1c80c1 -->
-<!-- REPO-CATALOG-DATE:2026-12-14 -->
+<!-- REPO-CATALOG-HASH:cf8ae7a353363b1a -->
+<!-- REPO-CATALOG-DATE:2026-12-16 -->
 <!-- REPO-CATALOG:END -->
 
 
